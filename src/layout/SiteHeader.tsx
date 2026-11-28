@@ -31,7 +31,7 @@ export function SiteHeader({ isMenuOpen, onOpenMenu }: SiteHeaderProps) {
       <a className="brand" href="#top" aria-label="Omar Azzam home">
         <span aria-hidden="true">OA</span>
         <small>
-          BACKEND
+          FULL-STACK
           <br />
           DEVELOPER
         </small>
@@ -42,7 +42,12 @@ export function SiteHeader({ isMenuOpen, onOpenMenu }: SiteHeaderProps) {
           const sectionId = item.href.replace('#', '');
           const isActive = sectionId === activeSection;
           return (
-            <a key={item.href} href={item.href} className={isActive ? 'is-active' : undefined} aria-current={isActive ? 'location' : undefined}>
+            <a
+              key={item.href}
+              href={item.href}
+              className={isActive ? 'is-active' : undefined}
+              aria-current={isActive ? 'location' : undefined}
+            >
               {item.label}
             </a>
           );

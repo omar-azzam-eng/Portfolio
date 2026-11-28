@@ -1,8 +1,7 @@
 import { ArrowDownRight, Download } from 'lucide-react';
 import { motion, useReducedMotion } from 'framer-motion';
 
-const TICKER_TEXT =
-  'NODE.JS — TYPESCRIPT — POSTGRESQL — NESTJS — WEBSOCKETS — REST — SYSTEM DESIGN';
+const TICKER_TEXT = 'REACT — NEXT.JS — TYPESCRIPT — NODE.JS — NESTJS — POSTGRESQL — WEBSOCKETS';
 
 export function HeroSection() {
   const reduceMotion = useReducedMotion();
@@ -19,7 +18,7 @@ export function HeroSection() {
         transition={{ delay: 0.2 }}
       >
         <span aria-hidden="true" />
-        BACKEND DEVELOPER · AI ENGINEERING
+        FULL-STACK DEVELOPER · AI ENGINEERING BACKGROUND
       </motion.div>
 
       <div className="hero-layout">
@@ -37,8 +36,8 @@ export function HeroSection() {
             animate={reduceMotion ? undefined : { y: 0, opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.06 }}
           >
-            I build systems
-            <span>behind the interface.</span>
+            I build products
+            <span>from UI to API.</span>
           </motion.h1>
           <motion.p
             className="hero-intro"
@@ -46,8 +45,8 @@ export function HeroSection() {
             animate={reduceMotion ? undefined : { opacity: 1, y: 0 }}
             transition={{ delay: 0.18 }}
           >
-            Scalable APIs, secure data flows, real-time architecture, and machine-learning systems
-            built with a focus on reliability.
+            React and Next.js interfaces, Node.js services, secure APIs, and reliable data flows —
+            built to make software useful from end to end.
           </motion.p>
           <motion.div
             className="hero-actions"

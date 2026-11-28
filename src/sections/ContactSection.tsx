@@ -7,13 +7,12 @@ export function ContactSection() {
       <div className="contact-grid" aria-hidden="true" />
       <p className="eyebrow">06 / OPEN CONNECTION</p>
       <h2 id="contact-title">
-        Have a system
+        Have a product
         <br />
-        that needs to <em>scale?</em>
+        to <em>build?</em>
       </h2>
       <p className="contact-intro">
-        I build the infrastructure behind products — from API design and databases to authentication
-        and real-time features.
+        Let’s connect about user-facing applications, APIs, and the work that brings them together.
       </p>
       <div className="contact-links">
         <a href="mailto:omar.azzam.eng@gmail.com" data-cursor="SEND EMAIL">

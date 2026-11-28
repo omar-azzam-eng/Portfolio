@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Omar Azzam — Full-Stack Developer</title>
+  <desc id="desc">Portfolio social preview card with React, Next.js, Node.js, and NestJS.</desc>
+  <rect width="1200" height="630" fill="#070907"/>
+  <g stroke="#1b251b" stroke-width="1">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M0 360H1200M0 420H1200M0 480H1200M0 540H1200M0 600H1200"/>
+    <path d="M60 0V630M120 0V630M180 0V630M240 0V630M300 0V630M360 0V630M420 0V630M480 0V630M540 0V630M600 0V630M660 0V630M720 0V630M780 0V630M840 0V630M900 0V630M960 0V630M1020 0V630M1080 0V630M1140 0V630"/>
+  </g>
+  <rect x="70" y="70" width="1060" height="490" rx="28" fill="#080b08" stroke="#34432e" stroke-width="2"/>
+  <text x="112" y="179" fill="#f1f4ed" font-family="Arial, sans-serif" font-size="80" font-weight="800" letter-spacing="-3">OMAR AZZAM</text>
+  <text x="114" y="247" fill="#c9ff3d" font-family="Arial, sans-serif" font-size="35" font-weight="700">FULL-STACK DEVELOPER</text>
+  <text x="114" y="315" fill="#a6aea1" font-family="monospace" font-size="23">REACT  •  NEXT.JS  •  NODE.JS  •  NESTJS</text>
+  <text x="114" y="510" fill="#f1f4ed" font-family="monospace" font-size="21">omar-azzam-eng.github.io/Portfolio</text>
+  <text x="760" y="481" fill="#1b251b" font-family="Arial, sans-serif" font-size="164" font-weight="800">OA</text>
+</svg>

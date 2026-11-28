@@ -2,65 +2,56 @@ import type { Education, Experience, Language, Project, SkillGroup } from '../ty
 
 export const skillGroups: readonly SkillGroup[] = [
   {
-    title: 'Backend Core',
-    description: 'The application layer — APIs, auth, runtime, validation, and real-time behavior.',
-    skills: [
-      'Node.js',
-      'TypeScript',
-      'JavaScript',
-      'REST',
-      'NestJS',
-      'Express',
-      'JWT',
-      'Socket',
-      'Zod',
-    ],
+    title: 'Frontend',
+    description: 'Interfaces and browser experiences built with modern web tools.',
+    skills: ['React.js', 'Next.js', 'TypeScript', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS'],
   },
   {
-    title: 'Data Layer',
-    description: 'Relational and document persistence, modeling, querying, and ORM workflows.',
-    skills: ['PostgreSQL', 'TypeORM', 'MongoDB'],
+    title: 'Backend',
+    description: 'Application services, APIs, authentication, and real-time features.',
+    skills: ['Node.js', 'NestJS', 'Express.js', 'RESTful APIs', 'WebSockets', 'JWT', 'Zod'],
   },
   {
-    title: 'Data + ML',
-    description: 'Analysis, visualization, classical machine learning, and deep-learning tooling.',
-    skills: [
-      'Python',
-      'Data analysis',
-      'Pandas',
-      'Matplotlib',
-      'Seaborn',
-      'Scikit-learn',
-      'PyTorch',
-    ],
+    title: 'Data',
+    description: 'Database modeling, querying, and persistence across SQL and document stores.',
+    skills: ['PostgreSQL', 'MongoDB', 'TypeORM', 'SQL'],
   },
   {
     title: 'Engineering',
-    description: 'Languages, environments, tooling, and collaborative problem solving.',
-    skills: ['OOP', 'C++', 'Java', 'Git', 'npm', 'Unix', 'MS Office', 'Team Working'],
+    description: 'Languages, development tools, and software design fundamentals.',
+    skills: [
+      'Python',
+      'C++',
+      'Java',
+      'OOP',
+      'Git',
+      'npm',
+      'Linux',
+      'Authentication',
+      'Authorization',
+    ],
   },
 ];
 
 export const experiences: readonly Experience[] = [
   {
-    role: 'Backend Developer',
+    role: 'Software Developer',
     company: 'Freelance',
     location: 'Remote',
     period: '11/2024 — Present',
     points: [
-      'Created a charity web application backend with Node.js, Express.js, and PostgreSQL to organize and manage daily organizational operations.',
-      'Developed the backend for an Android money-tracker application using TypeScript and NestJS, including multi-currency support and multi-account distribution logic.',
+      'Developed RESTful APIs and application logic for a charity management platform using Node.js, Express.js, and PostgreSQL to support daily operations and data management.',
+      'Developed application services for an Android money tracker using TypeScript and NestJS, including multi-currency support and multi-account distribution logic.',
     ],
   },
   {
     role: 'Teacher',
     company: 'German Board',
     location: 'As-Suwayda, Syria',
-    period: '01/2025 — 01/2026',
+    period: '01/2025 — 06/2025',
     points: [
-      'Taught a comprehensive course on applying AI in daily life and design.',
-      'Improved student AI proficiency scores by 25% within one month.',
-      'Increased student engagement by 30% through two project-based learning units.',
+      'Taught a course on AI in daily life and design, improving student AI proficiency scores by 25% within one month.',
+      'Designed and delivered two project-based learning units, increasing student engagement by 30%.',
     ],
     certificate: {
       title: 'Teaching Certificate',
@@ -74,19 +65,34 @@ export const projects: readonly Project[] = [
     index: '01',
     title: 'PharmaLink Backend',
     period: '05/2026 — Present',
-    type: 'Backend System',
+    type: 'API & Data Platform',
     description:
-      'A scalable pharmaceutical platform backend focused on robust relational modeling, maintainable APIs, and real-time system behavior.',
+      'A pharmaceutical inventory backend that combines relational data models, APIs, and real-time updates.',
     points: [
-      'Designed TypeORM + PostgreSQL models with emphasis on relational integrity and optimized structures.',
-      'Developed scalable RESTful APIs with Node.js.',
-      'Integrated WebSockets for real-time system updates.',
+      'Designed PostgreSQL and TypeORM models for pharmaceutical inventory with a focus on data integrity.',
+      'Developed RESTful APIs with Node.js for stock movement, order, and offer workflows.',
+      'Implemented real-time backend updates with WebSockets.',
     ],
     stack: ['Node.js', 'TypeScript', 'PostgreSQL', 'TypeORM', 'REST', 'WebSockets'],
     visual: 'system',
   },
   {
     index: '02',
+    title: 'NestJS Boilerplate',
+    period: '10/2026 — 10/2026',
+    type: 'Backend Foundation',
+    description:
+      'A reusable NestJS foundation for REST APIs, with modular services, authentication, database access, and validation.',
+    points: [
+      'Organized features into maintainable NestJS modules.',
+      'Added JWT authentication, role-based access control, and input validation.',
+      'Included PostgreSQL, TypeORM, centralized error handling, and automated tests.',
+    ],
+    stack: ['NestJS', 'TypeScript', 'PostgreSQL', 'TypeORM', 'JWT', 'Jest'],
+    visual: 'backend',
+  },
+  {
+    index: '03',
     title: 'Lung Cancer Classification',
     period: '02/2024 — 07/2024',
     type: 'AI / Machine Learning',
@@ -101,7 +107,7 @@ export const projects: readonly Project[] = [
     metric: { value: '97%', label: 'reported accuracy' },
   },
   {
-    index: '03',
+    index: '04',
     title: 'Book Recommendation System',
     period: '05/2026 — 08/2026',
     type: 'AI / Machine Learning',
@@ -117,23 +123,6 @@ export const projects: readonly Project[] = [
     layout: 'full-width',
     showMlPipeline: false,
     metric: { value: '71.92%', label: 'test accuracy' },
-  },
-  {
-    index: '04',
-    title: 'NestJs boiler plate',
-    period: '10/2026 — 10/2026',
-    type: 'Backend System',
-    description:
-      'A production-oriented NestJS backend boilerplate built with TypeScript, PostgreSQL, TypeORM, and JWT authentication. Designed with a modular architecture, role-based access control, input validation, centralized error handling, and automated testing to provide a reliable foundation for scalable REST APIs.',
-    points: [
-      'Focus on Modular Architecture and Maintainability.',
-      'Focus on Authentication, JWT Security, and Role-Based Access Control.',
-      'Focus on Database Integrity, Error Handling, and Automated Testing.',
-    ],
-    stack: ['NestJS', 'TypeScript', 'PostgreSQL', 'TypeORM', 'JWT', 'Jest'],
-    visual: 'backend',
-    layout: 'full-width',
-    showMlPipeline: false,
   },
 ];
 

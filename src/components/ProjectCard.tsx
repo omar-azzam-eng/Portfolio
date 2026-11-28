@@ -45,7 +45,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <h3>{project.title}</h3>
 
         <div className="project-narrative">
-          <p className="project-label">System brief</p>
+          <p className="project-label">Project brief</p>
           <p className="project-description">{project.description}</p>
         </div>
 

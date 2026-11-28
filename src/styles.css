@@ -1509,7 +1509,7 @@ button {
   transform: translateY(-1px);
 }
 
-/* Backend identity: simplified hierarchy and controlled typography */
+/* Full-stack profile: simplified hierarchy and controlled typography */
 .identity-title-wrap .section-title h2 {
   font-size: clamp(2.45rem, 4.6vw, 5.1rem);
   line-height: 0.94;

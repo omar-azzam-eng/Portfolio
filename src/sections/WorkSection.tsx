@@ -12,7 +12,7 @@ export function WorkSection() {
           id={TITLE_ID}
           number="01"
           eyebrow="Projects"
-          title="Building Scalable & Intelligent Systems"
+          title="Selected software projects."
         />
       </div>
       <div className="projects">

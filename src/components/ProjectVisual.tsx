@@ -90,16 +90,20 @@ function MachineLearningVisual({ project }: { readonly project: Project }) {
   );
 }
 
-function BackendVisual() {
+function BackendVisual({ project }: { readonly project: Project }) {
+  const isBoilerplate = project.visual === 'backend';
+
   return (
     <div
       className="project-visual backend-visual simple-backend-visual"
       role="img"
-      aria-label="PharmaLink backend system flow"
+      aria-label={`${project.title} architecture diagram`}
     >
       <div className="backend-topline">
-        <span>BACKEND SYSTEM</span>
-        <span className="backend-simple-status">SCALABLE · REAL-TIME</span>
+        <span>{isBoilerplate ? 'API FOUNDATION' : 'INVENTORY BACKEND'}</span>
+        <span className="backend-simple-status">
+          {isBoilerplate ? 'MODULAR · SECURE' : 'DATA · REAL-TIME'}
+        </span>
       </div>
 
       <div className="backend-flow" aria-hidden="true">
@@ -109,13 +113,13 @@ function BackendVisual() {
         </div>
         <span className="backend-flow-arrow">→</span>
         <div className="backend-flow-node">
-          <span>AUTH</span>
-          <small>JWT</small>
+          <span>{isBoilerplate ? 'AUTH' : 'ORDERS'}</span>
+          <small>{isBoilerplate ? 'JWT' : 'Offers'}</small>
         </div>
         <span className="backend-flow-arrow">→</span>
         <div className="backend-flow-node">
-          <span>CORE</span>
-          <small>Node.js</small>
+          <span>{isBoilerplate ? 'MODULES' : 'CORE'}</span>
+          <small>{isBoilerplate ? 'NestJS' : 'Node.js'}</small>
         </div>
         <span className="backend-flow-arrow">→</span>
         <div className="backend-flow-node">
@@ -127,13 +131,13 @@ function BackendVisual() {
       <div className="backend-realtime" aria-hidden="true">
         <span className="backend-realtime-dot" />
         <div>
-          <strong>WebSocket</strong>
-          <small>Real-time updates</small>
+          <strong>{isBoilerplate ? 'Validation' : 'WebSocket'}</strong>
+          <small>{isBoilerplate ? 'Validated input' : 'Real-time updates'}</small>
         </div>
       </div>
 
       <div className="backend-stack-line" aria-hidden="true">
-        <span>Node.js</span>
+        <span>{isBoilerplate ? 'NestJS' : 'Node.js'}</span>
         <span>TypeScript</span>
         <span>TypeORM</span>
         <span>PostgreSQL</span>
@@ -144,5 +148,5 @@ function BackendVisual() {
 
 export function ProjectVisual({ project }: ProjectVisualProps) {
   if (project.visual === 'ml') return <MachineLearningVisual project={project} />;
-  if (project.visual === 'system') return <BackendVisual />;
+  return <BackendVisual project={project} />;
 }

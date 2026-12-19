@@ -6,16 +6,18 @@ const TITLE_ID = 'work-title';
 
 export function WorkSection() {
   return (
-    <section id="work" className="section work-section" aria-labelledby={TITLE_ID}>
-      <div className="identity-title-wrap">
-        <SectionTitle
-          id={TITLE_ID}
-          number="01"
-          eyebrow="Projects"
-          title="Selected software projects."
-        />
-      </div>
-      <div className="projects">
+    <section
+      id="work"
+      className="scroll-mt-20 px-6 py-20 sm:px-10 lg:px-16"
+      aria-labelledby={TITLE_ID}
+    >
+      <SectionTitle
+        id={TITLE_ID}
+        number="01"
+        eyebrow="Projects"
+        title="Selected software projects."
+      />
+      <div className="mt-12 flex flex-col gap-14">
         {projects.map((project, index) => (
           <ProjectCard key={project.title} project={project} index={index} />
         ))}

@@ -29,44 +29,53 @@ const IDENTITY_PILLARS = [
 
 export function ProfileSection() {
   return (
-    <section id="profile" className="section profile-section" aria-labelledby={TITLE_ID}>
-      <div className="identity-title-wrap">
-        <SectionTitle
-          id={TITLE_ID}
-          number="02"
-          eyebrow="Full-Stack Profile"
-          title="Across the entire product."
-        />
-      </div>
+    <section
+      id="profile"
+      className="scroll-mt-20 px-6 py-20 sm:px-10 lg:px-16"
+      aria-labelledby={TITLE_ID}
+    >
+      <SectionTitle
+        id={TITLE_ID}
+        number="02"
+        eyebrow="Full-Stack Profile"
+        title="Across the entire product."
+      />
 
-      <div className="profile-layout">
-        <Reveal className="statement">
+      <Reveal className="mt-10 bg-base-200 p-8 sm:p-12">
+        <p className="max-w-4xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
+          Full-stack developer with <span className="text-primary">2+ years</span> of hands-on
+          software development experience building scalable and secure applications.
+        </p>
+        <div className="mt-8 grid gap-6 text-base leading-relaxed text-base-content/75 lg:grid-cols-2">
           <p>
-            Full-stack developer with <strong>2+ years</strong> of hands-on software development
-            experience.
-          </p>
-        </Reveal>
-        <Reveal className="profile-copy" delay={0.08}>
-          <p>
-            Skilled in JavaScript, TypeScript, React, Next.js, Node.js, and NestJS, with experience
-            in REST APIs, database design, authentication, and real-time features.
+            Skilled in JavaScript, TypeScript, React.js, Next.js, Node.js, and NestJS, with
+            experience in RESTful APIs, database design, authentication, and real-time application
+            features.
           </p>
           <p>
-            Focused on efficient, maintainable, user-focused software that connects a clear
-            interface with dependable application services.
+            Focused on developing efficient, maintainable, and user-focused software solutions.
           </p>
-        </Reveal>
-      </div>
+        </div>
+      </Reveal>
 
-      <div className="identity-pillars" aria-label="Full-stack development focus areas">
+      <div
+        className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-4"
+        aria-label="Full-stack development focus areas"
+      >
         {IDENTITY_PILLARS.map(({ icon: Icon, label, text }, index) => (
-          <Reveal key={label} className="identity-pillar" delay={index * 0.045}>
-            <div className="identity-pillar-icon" aria-hidden="true">
-              <Icon size={18} />
-            </div>
-            <span>{String(index + 1).padStart(2, '0')}</span>
-            <h3>{label}</h3>
-            <p>{text}</p>
+          <Reveal key={label} delay={index * 0.045}>
+            <article className="card card-border h-full bg-base-200">
+              <div className="card-body">
+                <div className="flex items-center justify-between">
+                  <Icon size={18} aria-hidden="true" />
+                  <span className="font-mono text-xs text-primary">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                </div>
+                <h3 className="card-title mt-4 text-xl">{label}</h3>
+                <p className="text-base-content/70">{text}</p>
+              </div>
+            </article>
           </Reveal>
         ))}
       </div>

@@ -2,34 +2,34 @@ import type { Education, Experience, Language, Project, SkillGroup } from '../ty
 
 export const skillGroups: readonly SkillGroup[] = [
   {
+    title: 'Languages',
+    description: 'Languages used across interfaces, services, and machine learning work.',
+    skills: ['JavaScript', 'TypeScript', 'Python', 'C++', 'Java'],
+  },
+  {
     title: 'Frontend',
     description: 'Interfaces and browser experiences built with modern web tools.',
-    skills: ['React.js', 'Next.js', 'TypeScript', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS'],
+    skills: ['React.js', 'Next.js', 'HTML5', 'CSS3', 'Tailwind CSS'],
   },
   {
-    title: 'Backend',
-    description: 'Application services, APIs, authentication, and real-time features.',
-    skills: ['Node.js', 'NestJS', 'Express.js', 'RESTful APIs', 'WebSockets', 'JWT', 'Zod'],
+    title: 'Frameworks & APIs',
+    description: 'Application services, APIs, and real-time features.',
+    skills: ['Node.js', 'NestJS', 'Express.js', 'RESTful APIs', 'WebSockets'],
   },
   {
-    title: 'Data',
+    title: 'Databases & ORM',
     description: 'Database modeling, querying, and persistence across SQL and document stores.',
     skills: ['PostgreSQL', 'MongoDB', 'TypeORM', 'SQL'],
   },
   {
-    title: 'Engineering',
-    description: 'Languages, development tools, and software design fundamentals.',
-    skills: [
-      'Python',
-      'C++',
-      'Java',
-      'OOP',
-      'Git',
-      'npm',
-      'Linux',
-      'Authentication',
-      'Authorization',
-    ],
+    title: 'Tools',
+    description: 'Day-to-day development tools.',
+    skills: ['Git', 'npm', 'Linux', 'Zod'],
+  },
+  {
+    title: 'Concepts',
+    description: 'Design and security fundamentals used in the work.',
+    skills: ['OOP', 'JWT', 'Authentication', 'Authorization', 'API Integration'],
   },
 ];
 
@@ -41,7 +41,17 @@ export const experiences: readonly Experience[] = [
     period: '11/2024 — Present',
     points: [
       'Developed RESTful APIs and application logic for a charity management platform using Node.js, Express.js, and PostgreSQL to support daily operations and data management.',
-      'Developed application services for an Android money tracker using TypeScript and NestJS, including multi-currency support and multi-account distribution logic.',
+      'Developed application services for an Android money tracker using TypeScript and NestJS, implementing multi-currency support and multi-account distribution logic.',
+    ],
+  },
+  {
+    role: 'Full-Stack Developer Intern',
+    company: 'CodeAlpha',
+    location: 'Remote',
+    period: '04/2025 — 10/2025',
+    points: [
+      'Worked on live software development projects under the guidance of experienced industry mentors.',
+      'Applied full-stack development concepts to practical project requirements, building hands-on experience in frontend and backend development.',
     ],
   },
   {
@@ -64,14 +74,14 @@ export const projects: readonly Project[] = [
   {
     index: '01',
     title: 'PharmaLink Backend',
-    period: '05/2026 — Present',
+    period: '10/2025 — 10/2026',
     type: 'API & Data Platform',
     description:
-      'A pharmaceutical inventory backend that combines relational data models, APIs, and real-time updates.',
+      'A pharmaceutical management platform for inventory, orders, and offers, with relational data and real-time updates.',
     points: [
-      'Designed PostgreSQL and TypeORM models for pharmaceutical inventory with a focus on data integrity.',
-      'Developed RESTful APIs with Node.js for stock movement, order, and offer workflows.',
-      'Implemented real-time backend updates with WebSockets.',
+      'Designed relational database models with PostgreSQL and TypeORM to support pharmaceutical inventory management and maintain data integrity.',
+      'Developed RESTful APIs with Node.js and worked on stock movement, order, and offer management workflows.',
+      'Implemented real-time system updates using WebSockets to support responsive application services.',
     ],
     stack: ['Node.js', 'TypeScript', 'PostgreSQL', 'TypeORM', 'REST', 'WebSockets'],
     visual: 'system',
